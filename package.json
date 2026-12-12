@@ -86,7 +86,7 @@
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22.12.0"
   },
