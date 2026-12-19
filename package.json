@@ -70,7 +70,7 @@
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "26.6.12",
     "@types/object-hash": "3.0.6",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
     "husky": "9.1.7",
